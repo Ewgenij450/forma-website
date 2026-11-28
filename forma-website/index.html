@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FORMA — студия дизайна интерьеров. Создаём продуманные пространства для жизни и работы.">
+  <title>FORMA — студия дизайна интерьеров</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="FORMA — на главную">FORMA<span>.</span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="navigation" aria-label="Основная навигация">
+      <a href="#about">О студии</a>
+      <a href="#services">Услуги</a>
+      <a href="#projects">Проекты</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="header-link" href="#contact">Обсудить проект <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Студия дизайна интерьеров</p>
+        <h1>Пространство,<br><em>в котором</em><br>хочется жить.</h1>
+        <p class="hero-description">Создаём спокойные, функциональные и выразительные интерьеры, отражающие характер своих владельцев.</p>
+        <a class="button button-dark" href="#projects">Смотреть проекты <span>↗</span></a>
+        <div class="hero-note"><span class="note-dot"></span> От идеи до реализации</div>
+      </div>
+      <div class="hero-art" aria-label="Абстрактная композиция в тёплых интерьерных оттенках">
+        <div class="art-sun"></div>
+        <div class="art-arch"></div>
+        <div class="art-block"></div>
+        <div class="art-caption">Тишина форм<br>и тепло материалов</div>
+        <div class="art-index">01 / 04</div>
+      </div>
+      <div class="hero-bottom"><span>МОСКВА · РАБОТАЕМ ОНЛАЙН</span><span>ПРОКРУТИТЕ ВНИЗ ↓</span></div>
+    </section>
+
+    <section class="intro section" id="about">
+      <p class="section-kicker">01 — О СТУДИИ</p>
+      <div>
+        <h2>Красота — это когда<br>всё <em>на своём месте.</em></h2>
+        <p class="intro-text">FORMA — независимая дизайн-студия. Мы соединяем эстетику, удобство и внимание к деталям, чтобы создавать интерьеры, которые остаются актуальными надолго.</p>
+        <a class="text-link" href="#contact">Познакомиться ближе <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section-heading">
+        <p class="section-kicker">02 — ЧТО МЫ ДЕЛАЕМ</p>
+        <h2>Продумываем<br><em>каждую деталь.</em></h2>
+      </div>
+      <div class="service-list">
+        <article class="service-item"><span>01</span><div><h3>Дизайн интерьера</h3><p>Целостная концепция пространства, подбор материалов, мебели и света.</p></div><b>↗</b></article>
+        <article class="service-item"><span>02</span><div><h3>Планировочные решения</h3><p>Работа с эргономикой и сценариями жизни, чтобы каждый метр был полезным.</p></div><b>↗</b></article>
+        <article class="service-item"><span>03</span><div><h3>Авторское сопровождение</h3><p>Помогаем сохранить идею проекта на каждом этапе реализации.</p></div><b>↗</b></article>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="projects-heading">
+        <div><p class="section-kicker">03 — ИЗБРАННОЕ</p><h2>Проекты с <em>характером.</em></h2></div>
+        <p>Каждое пространство — отдельная история<br>о людях, привычках и ощущениях.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-large">
+          <div class="project-visual visual-one"><div class="visual-window"></div><div class="visual-sofa"></div><div class="visual-table"></div></div>
+          <div class="project-meta"><div><h3>Тихий берег</h3><p>Квартира · 86 м²</p></div><span>2025</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-two"><div class="visual-frame"></div><div class="visual-chair"></div><div class="visual-lamp"></div></div>
+          <div class="project-meta"><div><h3>Тёплый минимализм</h3><p>Загородный дом · 142 м²</p></div><span>2024</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <p class="section-kicker">НАШ ПОДХОД</p>
+      <blockquote>«Хороший интерьер<br>не отвлекает от жизни.<br><em>Он помогает ей случиться.»</em></blockquote>
+      <span class="quote-mark">F.</span>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div><p class="section-kicker">04 — СВЯЗАТЬСЯ</p><h2>Давайте создадим<br><em>что-то настоящее.</em></h2><p class="contact-text">Расскажите о вашей идее — мы обсудим задачу и предложим следующий шаг.</p></div>
+      <form class="contact-form" id="contact-form">
+        <label for="name">Ваше имя</label>
+        <input id="name" name="name" type="text" placeholder="Как к вам обращаться?" required>
+        <label for="email">Электронная почта</label>
+        <input id="email" name="email" type="email" placeholder="name@example.com" required>
+        <label for="message">Расскажите о проекте</label>
+        <textarea id="message" name="message" rows="3" placeholder="Что вы планируете?" required></textarea>
+        <button class="button button-dark" type="submit">Отправить заявку <span>↗</span></button>
+        <p class="form-note" id="form-note">Демонстрационная форма: отправка на сервер пока не подключена.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo" href="#home">FORMA<span>.</span></a>
+    <p>Пространства со смыслом.</p>
+    <a href="#home">Наверх ↑</a>
+    <small>© 2025 FORMA Studio. Демонстрационный проект.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
